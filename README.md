@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="assets/solla_katu_bommai.gif"
+    src="asstes/solla_katu_bommai.gif"
     width="800"
     alt="Priyan's animated profile banner"
   />
