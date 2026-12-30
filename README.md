@@ -1,4 +1,13 @@
+<div align="center">
+  <img
+    src="assets/solla_katu_bommai.gif"
+    width="800"
+    alt="Priyan's animated profile banner"
+  />
+</div>
+
 ## Hi there 👋
+
 
 <!--
 **Priyan503/Priyan503** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,4 +24,3 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyan503)](https://github.com/anuraghazra/github-readme-stats)
