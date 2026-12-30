@@ -1,7 +1,8 @@
 <div align="center">
   <img
     src="asstes/solla_katu_bommai.gif"
-    width="350"
+    width="450"
+    height="270"
     alt="Priyan's animated profile banner"
   />
 </div>
