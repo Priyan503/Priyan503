@@ -2,7 +2,7 @@
   <img
     src="asstes/solla_katu_bommai.gif"
     width="800"
-    height="500"
+    height="350"
     alt="Priyan's animated profile banner"
   />
 </div>
